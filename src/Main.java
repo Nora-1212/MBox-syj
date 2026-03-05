@@ -17,7 +17,11 @@ public class Main{
          * 
          * 
         */
+        MusicBox mbox2 = new MusicBox("S78KL90", 'N', "Summer Breeze", "Sunny Days",
+                "Coastal Waves", "Pop", "Ocean Records", "Melody Stars");
         
+        playsong.playSong(mbox2.getSongID(), mbox2.getPremiumSong(), 1);
+
 
     }
 }
